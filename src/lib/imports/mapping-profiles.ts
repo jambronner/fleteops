@@ -93,13 +93,6 @@ export function readImportMappingProfilesFromTenantMetadata(
   return parseImportMappingProfiles(metadata.importMappingProfiles);
 }
 
-export function getImportMappingProfileById(
-  profiles: ImportMappingProfile[],
-  id: string,
-): ImportMappingProfile | null {
-  return profiles.find((profile) => profile.id === id) ?? null;
-}
-
 const importMappingProfileInputSchema = z.object({
   name: z.string().trim().min(1),
   importType: importMappingProfileImportTypeSchema,
@@ -265,14 +258,9 @@ export function findMatchingImportMappingProfile(args: {
 
 // --- Thin, tenant-scoped repository (DB access only; all decisions above are pure) ------------
 //
-// upsert/delete are read-modify-write on the single `tenants.metadata` jsonb column: read the
-// current profiles array, apply a pure decision, write the whole (merged) metadata object back.
-// Two concurrent confirms for the same tenant doing that naively -- plain SELECT then UPDATE, no
-// locking -- can both read the same starting metadata and the later UPDATE silently discards the
-// earlier one's saved profile (last-writer-wins on the *entire* object, not just the one key).
-// Both mutations below instead run inside a transaction that takes `SELECT ... FOR UPDATE` on the
-// tenant row first: a second concurrent transaction blocks on that SELECT until the first one
-// commits its UPDATE, so it always merges onto the up-to-date metadata rather than a stale read.
+// Upsert reads the profiles from `tenants.metadata`, merges the change, and writes the merged
+// metadata back. A transaction takes `SELECT ... FOR UPDATE` on the tenant row before reading
+// the profiles so concurrent confirms cannot overwrite each other's changes.
 // The merge always spreads the freshly-locked-read metadata before overwriting just the
 // `importMappingProfiles` key, so other metadata keys (present now or added later) are preserved.
 
@@ -292,14 +280,6 @@ export async function listImportMappingProfiles(tenantId: string): Promise<Impor
   const [row] = await db.select({ metadata: tenants.metadata }).from(tenants).where(eq(tenants.id, tenantId)).limit(1);
 
   return readImportMappingProfilesFromTenantMetadata(row?.metadata ?? null);
-}
-
-export async function getImportMappingProfileForTenant(args: {
-  tenantId: string;
-  id: string;
-}): Promise<ImportMappingProfile | null> {
-  const profiles = await listImportMappingProfiles(args.tenantId);
-  return getImportMappingProfileById(profiles, args.id);
 }
 
 export async function upsertImportMappingProfileForTenant(args: {
@@ -335,29 +315,6 @@ export async function upsertImportMappingProfileForTenant(args: {
       .where(eq(tenants.id, args.tenantId));
 
     return { ok: true, profile: merged.profile, profiles: merged.profiles };
-  });
-}
-
-export async function deleteImportMappingProfileForTenant(args: { tenantId: string; id: string }): Promise<void> {
-  const database = requireDb();
-
-  await database.transaction(async (tx) => {
-    const [row] = await tx
-      .select({ metadata: tenants.metadata })
-      .from(tenants)
-      .where(eq(tenants.id, args.tenantId))
-      .for("update");
-
-    const existingProfiles = readImportMappingProfilesFromTenantMetadata(row?.metadata ?? null);
-    const profiles = deleteImportMappingProfile({ profiles: existingProfiles, id: args.id });
-
-    await tx
-      .update(tenants)
-      .set({
-        metadata: { ...(row?.metadata ?? {}), importMappingProfiles: profiles },
-        updatedAt: new Date(),
-      })
-      .where(eq(tenants.id, args.tenantId));
   });
 }
 

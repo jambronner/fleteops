@@ -33,4 +33,3 @@ export const normalizedInboundEmailMessageSchema = z.object({
 });
 
 export type NormalizedInboundEmailMessage = z.infer<typeof normalizedInboundEmailMessageSchema>;
-export type NormalizedInboundEmailAttachment = z.infer<typeof normalizedInboundEmailAttachmentSchema>;

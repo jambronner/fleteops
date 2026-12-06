@@ -1021,34 +1021,6 @@ export async function getStoredDocumentContext(args: { tenantId: string; documen
   };
 }
 
-export async function listRecentDocumentsForTenant(args: { tenantId: string; limit?: number }) {
-  const database = requireDb();
-  const limit = args.limit ?? 12;
-  const rows = await database
-    .select({
-      id: documents.id,
-      documentType: documents.documentType,
-      sourceChannel: documents.sourceChannel,
-      originalFileName: documents.originalFileName,
-      extractionStatus: documents.extractionStatus,
-      createdAt: documents.createdAt,
-      fileUrl: documents.fileUrl,
-      metadata: documents.metadata,
-    })
-    .from(documents)
-    .where(and(eq(documents.tenantId, args.tenantId), isNull(documents.archivedAt)))
-    .orderBy(desc(documents.createdAt))
-    .limit(limit);
-
-  const shipmentContexts = await listShipmentContextsForTenant(args.tenantId);
-  return hydrateDocumentRecords({
-    tenantId: args.tenantId,
-    rows,
-    shipmentContexts,
-    includeCandidates: false,
-  });
-}
-
 export async function listEvidenceWorkspaceForTenant(args: {
   tenantId: string;
   recentLimit?: number;

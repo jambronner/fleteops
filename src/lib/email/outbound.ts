@@ -12,10 +12,6 @@ export type OutboundSendResult =
   | { status: "skipped"; reason: "sender_not_configured" }
   | { status: "error"; detail: string };
 
-export function isOutboundEmailConfigured() {
-  return Boolean(getResendApiKey());
-}
-
 export async function sendOutboundEmail(message: OutboundEmail): Promise<OutboundSendResult> {
   const apiKey = getResendApiKey();
 

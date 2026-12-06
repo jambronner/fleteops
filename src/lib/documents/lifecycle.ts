@@ -9,5 +9,3 @@ export const documentLifecycleRequestSchema = z.discriminatedUnion("action", [
     action: z.literal("restore"),
   }),
 ]);
-
-export type DocumentLifecycleRequest = z.infer<typeof documentLifecycleRequestSchema>;

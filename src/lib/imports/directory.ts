@@ -1,5 +1,4 @@
 import type { AppSession } from "@/lib/auth/session";
-import { getImportTypeLabel } from "@/lib/imports/contracts";
 import { parseSpreadsheet } from "@/lib/imports/spreadsheet";
 import { normalizeImportedDirectoryText } from "@/lib/imports/text-normalization";
 import { createLocationRecord, getPartnerLocations } from "@/lib/partners/locations";
@@ -414,22 +413,4 @@ export async function processDirectoryImport(args: {
     warnings,
     itemType: args.itemType,
   } satisfies DirectoryImportResult;
-}
-
-export function getDirectorySubtypeLabel(itemType: DirectoryItemType, locale: string) {
-  if (locale === "en") {
-    return {
-      counterparties: "Counterparties",
-      locations: "Locations",
-    }[itemType];
-  }
-
-  return {
-    counterparties: "Contrapartes",
-    locations: "Ubicaciones",
-  }[itemType];
-}
-
-export function getDirectoryImportLabel(locale: string) {
-  return getImportTypeLabel("directory", locale);
 }
