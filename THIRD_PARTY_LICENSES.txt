@@ -10764,6 +10764,66 @@ ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 
+===== @isaacs/nonrecursive-glob-match@1.1.0 — LICENSE.md =====
+
+# Blue Oak Model License
+
+Version 1.0.0
+
+## Purpose
+
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules.  The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice.  If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+***As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim.***
+
+
+
 ===== @jpwilliams/waitgroup@2.1.1 — LICENSE =====
 
 MIT License
@@ -37651,7 +37711,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/eslint-plugin@8.72.0 — LICENSE =====
+===== @typescript-eslint/eslint-plugin@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37677,7 +37737,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/parser@8.72.0 — LICENSE =====
+===== @typescript-eslint/parser@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37703,7 +37763,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/project-service@8.72.0 — LICENSE =====
+===== @typescript-eslint/project-service@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37729,7 +37789,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/scope-manager@8.72.0 — LICENSE =====
+===== @typescript-eslint/scope-manager@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37755,7 +37815,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/tsconfig-utils@8.72.0 — LICENSE =====
+===== @typescript-eslint/tsconfig-utils@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37781,7 +37841,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/type-utils@8.72.0 — LICENSE =====
+===== @typescript-eslint/type-utils@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37807,7 +37867,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/types@8.72.0 — LICENSE =====
+===== @typescript-eslint/types@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37833,7 +37893,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/typescript-estree@8.72.0 — LICENSE =====
+===== @typescript-eslint/typescript-estree@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37859,7 +37919,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/utils@8.72.0 — LICENSE =====
+===== @typescript-eslint/utils@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -37885,7 +37945,7 @@ SOFTWARE.
 
 
 
-===== @typescript-eslint/visitor-keys@8.72.0 — LICENSE =====
+===== @typescript-eslint/visitor-keys@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -39806,7 +39866,7 @@ SOFTWARE.
 
 
 
-===== brace-expansion@5.0.12 — LICENSE =====
+===== brace-expansion@5.1.2 — LICENSE =====
 
 MIT License
 
@@ -40830,7 +40890,7 @@ SOFTWARE.
 
 
 
-===== cross-spawn@7.0.6 — LICENSE =====
+===== cross-spawn@7.1.2 — LICENSE =====
 
 The MIT License (MIT)
 
@@ -48005,7 +48065,7 @@ OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
 
-===== minimatch@10.2.6 — LICENSE.md =====
+===== minimatch@11.0.10 — LICENSE.md =====
 
 # Blue Oak Model License
 
@@ -48291,7 +48351,7 @@ SOFTWARE.
 
 
 
-===== next@16.4.3 — license.md =====
+===== next@16.4.5 — license.md =====
 
 The MIT License (MIT)
 
@@ -50329,6 +50389,26 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 
+===== semver@7.8.6 — LICENSE =====
+
+The ISC License
+
+Copyright (c) Isaac Z. Schlueter and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
+IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+
 ===== set-function-length@1.2.2 — LICENSE =====
 
 MIT License
@@ -51676,7 +51756,7 @@ END OF TERMS AND CONDITIONS
 
 
 
-===== typescript-eslint@8.72.0 — LICENSE =====
+===== typescript-eslint@8.74.0 — LICENSE =====
 
 MIT License
 
@@ -52084,7 +52164,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 
-===== ws@8.22.0 — LICENSE =====
+===== ws@8.23.1 — LICENSE =====
 
 Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
 Copyright (c) 2013 Arnout Kazemier and contributors
