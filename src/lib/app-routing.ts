@@ -1,7 +1,6 @@
 import { getAppUrl, getMarketingUrl } from "@/lib/env";
 
 export const APP_DASHBOARD_PATH = "/dashboard";
-export const APP_LOGIN_PATH = "/login";
 
 const LOCAL_HOSTNAMES = new Set(["localhost", "127.0.0.1", "::1"]);
 
@@ -60,17 +59,8 @@ export function getAppHomePathForHost(hostHeader: string | null | undefined) {
   return isConfiguredAppHost(hostHeader) ? "/" : APP_DASHBOARD_PATH;
 }
 
-export function getAppHomePathForConfiguredUrl() {
-  const appHostname = getConfiguredAppHostname();
-  return appHostname && !isLocalHostname(appHostname) ? "/" : APP_DASHBOARD_PATH;
-}
-
 export function getAppAbsoluteUrl(path: string) {
   return new URL(path, getAppUrl()).toString();
-}
-
-export function getAppLoginUrl() {
-  return getAppAbsoluteUrl(APP_LOGIN_PATH);
 }
 
 export function getMarketingHomeUrl(fallbackUrl: string) {

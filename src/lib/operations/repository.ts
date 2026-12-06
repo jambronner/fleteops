@@ -101,38 +101,6 @@ export type ManualShipmentImportReview = {
   needsOrganizationReview: boolean;
 };
 
-export type ManualPurchaseOrderRecord = {
-  id: string;
-  issuerOrgId: string;
-  supplierOrgId: string | null;
-  shipToLocationId: string | null;
-  billToLocationId: string | null;
-  poNumber: string;
-  externalPoNumber: string | null;
-  status: string | null;
-  issuerName: string | null;
-  supplierName: string | null;
-  shipToLocationName: string | null;
-  billToLocationName: string | null;
-  poDate: string | null;
-  requestedDeliveryDate: string | null;
-  note: string | null;
-  lines: ManualPurchaseOrderLineRecord[];
-  createdAt: string;
-};
-
-export type ManualPurchaseOrderLineRecord = {
-  id: string;
-  lineNumber: number | null;
-  externalProductCode: string | null;
-  description: string;
-  qtyOrdered: string | null;
-  uom: string | null;
-  unitPrice: string | null;
-  lineTotal: string | null;
-  requestedDeliveryDate: string | null;
-};
-
 export type ManualShipmentDetail = {
   shipment: ManualShipmentRecord;
   linkedPurchaseOrders: WorkspacePurchaseOrderOption[];
@@ -245,23 +213,6 @@ function normalizeLocationIds(primaryLocationId?: string | null, locationIds?: s
     seen.add(value);
     return true;
   });
-}
-
-function parseManualNote(metadata: Record<string, unknown> | null | undefined) {
-  if (!metadata || typeof metadata !== "object" || !("manualNote" in metadata)) {
-    return null;
-  }
-
-  return String(metadata.manualNote ?? "");
-}
-
-function parseLineRequestedDate(metadata: Record<string, unknown> | null | undefined) {
-  if (!metadata || typeof metadata !== "object" || !("requestedDeliveryDate" in metadata)) {
-    return null;
-  }
-
-  const value = metadata.requestedDeliveryDate;
-  return typeof value === "string" && value.length > 0 ? value : null;
 }
 
 function stringMetadataValue(metadata: Record<string, unknown> | null | undefined, key: string) {
@@ -641,127 +592,6 @@ export async function getManualShipments(tenantId: string): Promise<ManualShipme
       createdAt: row.createdAt.toISOString(),
     };
   });
-}
-
-export async function getManualPurchaseOrders(tenantId: string): Promise<ManualPurchaseOrderRecord[]> {
-  const database = requireDb();
-  const poRows = await database
-    .select({
-      id: purchaseOrders.id,
-      issuerOrgId: purchaseOrders.issuerOrgId,
-      supplierOrgId: purchaseOrders.supplierOrgId,
-      shipToLocationId: purchaseOrders.shipToLocationId,
-      billToLocationId: purchaseOrders.billToLocationId,
-      poNumber: purchaseOrders.poNumber,
-      externalPoNumber: purchaseOrders.externalPoNumber,
-      poDate: purchaseOrders.poDate,
-      requestedDeliveryDate: purchaseOrders.requestedDeliveryDate,
-      status: purchaseOrders.status,
-      metadata: purchaseOrders.metadata,
-      createdAt: purchaseOrders.createdAt,
-    })
-    .from(purchaseOrders)
-    .where(eq(purchaseOrders.tenantId, tenantId))
-    .orderBy(desc(purchaseOrders.createdAt));
-
-  const purchaseOrderIds = poRows.map((row) => row.id);
-
-  const organizationIds = Array.from(
-    new Set(
-      poRows.flatMap((row) =>
-        [row.issuerOrgId, row.supplierOrgId].filter((value): value is string => Boolean(value)),
-      ),
-    ),
-  );
-  const locationIds = Array.from(
-    new Set(
-      poRows.flatMap((row) =>
-        [row.shipToLocationId, row.billToLocationId].filter((value): value is string => Boolean(value)),
-      ),
-    ),
-  );
-
-  const [organizationRows, locationRows] = await Promise.all([
-    organizationIds.length
-      ? database
-          .select({
-            id: organizations.id,
-            legalName: organizations.legalName,
-            displayName: organizations.displayName,
-          })
-          .from(organizations)
-          .where(inArray(organizations.id, organizationIds))
-      : [],
-    locationIds.length
-      ? database
-          .select({
-            id: locations.id,
-            name: locations.name,
-          })
-          .from(locations)
-          .where(inArray(locations.id, locationIds))
-      : [],
-  ]);
-
-  const lineRows = purchaseOrderIds.length
-    ? await database
-        .select({
-          id: purchaseOrderLines.id,
-          purchaseOrderId: purchaseOrderLines.purchaseOrderId,
-          lineNumber: purchaseOrderLines.lineNumber,
-          externalProductCode: purchaseOrderLines.externalProductCode,
-          description: purchaseOrderLines.description,
-          qtyOrdered: purchaseOrderLines.qtyOrdered,
-          uom: purchaseOrderLines.uom,
-          unitPrice: purchaseOrderLines.unitPrice,
-          lineTotal: purchaseOrderLines.lineTotal,
-          metadata: purchaseOrderLines.metadata,
-          createdAt: purchaseOrderLines.createdAt,
-        })
-        .from(purchaseOrderLines)
-        .where(inArray(purchaseOrderLines.purchaseOrderId, purchaseOrderIds))
-        .orderBy(asc(purchaseOrderLines.lineNumber), asc(purchaseOrderLines.createdAt))
-    : [];
-
-  const organizationMap = new Map(organizationRows.map((row) => [row.id, buildOrganizationLabel(row)]));
-  const locationMap = new Map(locationRows.map((row) => [row.id, row.name]));
-  const lineMap = new Map<string, ManualPurchaseOrderLineRecord[]>();
-
-  for (const row of lineRows) {
-    const current = lineMap.get(row.purchaseOrderId) ?? [];
-    current.push({
-      id: row.id,
-      lineNumber: row.lineNumber,
-      externalProductCode: row.externalProductCode,
-      description: row.description,
-      qtyOrdered: row.qtyOrdered ? String(row.qtyOrdered) : null,
-      uom: row.uom,
-      unitPrice: row.unitPrice ? String(row.unitPrice) : null,
-      lineTotal: row.lineTotal ? String(row.lineTotal) : null,
-      requestedDeliveryDate: parseLineRequestedDate(row.metadata),
-    });
-    lineMap.set(row.purchaseOrderId, current);
-  }
-
-  return poRows.map((row) => ({
-    id: row.id,
-    issuerOrgId: row.issuerOrgId,
-    supplierOrgId: row.supplierOrgId,
-    shipToLocationId: row.shipToLocationId,
-    billToLocationId: row.billToLocationId,
-    poNumber: row.poNumber,
-    externalPoNumber: row.externalPoNumber,
-    status: row.status,
-    issuerName: organizationMap.get(row.issuerOrgId) ?? null,
-    supplierName: row.supplierOrgId ? organizationMap.get(row.supplierOrgId) ?? null : null,
-    shipToLocationName: row.shipToLocationId ? locationMap.get(row.shipToLocationId) ?? null : null,
-    billToLocationName: row.billToLocationId ? locationMap.get(row.billToLocationId) ?? null : null,
-    poDate: row.poDate,
-    requestedDeliveryDate: row.requestedDeliveryDate,
-    note: parseManualNote(row.metadata),
-    lines: lineMap.get(row.id) ?? [],
-    createdAt: row.createdAt.toISOString(),
-  }));
 }
 
 export async function getManualShipmentDetail(

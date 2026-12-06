@@ -53,8 +53,6 @@ export const intakeClassificationResultSchema = z.object({
   updates: intakeUpdateSchema.default({}),
 });
 
-export type IntakeClassification = z.infer<typeof intakeClassificationSchema>;
-export type IntakeAction = z.infer<typeof intakeActionSchema>;
 export type IntakeClassificationResult = z.infer<typeof intakeClassificationResultSchema>;
 
 export type IntakeClassificationInput = {

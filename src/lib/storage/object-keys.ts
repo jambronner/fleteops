@@ -40,22 +40,6 @@ export function buildContentAddressedDocumentObjectKey(args: {
   ].join("/");
 }
 
-export function buildDocumentObjectKey(args: {
-  tenantId: string;
-  documentId: string;
-  originalFileName?: string | null;
-}) {
-  const safeName = sanitizeFileName(args.originalFileName);
-
-  return [
-    "tenants",
-    args.tenantId,
-    "documents",
-    args.documentId,
-    `${Date.now()}-${randomUUID()}-${safeName}`,
-  ].join("/");
-}
-
 export function buildImportBatchObjectKey(args: {
   tenantId: string;
   importBatchId: string;

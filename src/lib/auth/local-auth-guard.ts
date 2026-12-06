@@ -2,23 +2,6 @@ import { env, isLocalAuthAllowedInProduction } from "@/lib/env";
 import { isSupabaseAuthEnabled } from "@/lib/supabase/config";
 
 /**
- * Thrown when local (passwordless dev) auth would be used in a production
- * runtime. `AUTH_PROVIDER` defaults to `local`, so a production deployment that
- * forgets to configure Supabase auth would otherwise silently accept anyone.
- */
-export class LocalAuthDisabledError extends Error {
-  code = "local_auth_disabled" as const;
-
-  constructor() {
-    super(
-      "Local auth is disabled in production. Configure Supabase auth (AUTH_PROVIDER=supabase " +
-        "with a valid project URL and anon key), or set ALLOW_LOCAL_AUTH_IN_PRODUCTION=1 to override.",
-    );
-    this.name = "LocalAuthDisabledError";
-  }
-}
-
-/**
  * Pure decision: may local auth create a session under these conditions?
  *
  * Local auth is refused only when it is the *active* provider (Supabase auth is
@@ -52,10 +35,4 @@ export function isLocalAuthAllowed() {
     productionRuntime: isProductionRuntime(),
     overrideEnabled: isLocalAuthAllowedInProduction(),
   });
-}
-
-export function assertLocalAuthAllowed() {
-  if (!isLocalAuthAllowed()) {
-    throw new LocalAuthDisabledError();
-  }
 }

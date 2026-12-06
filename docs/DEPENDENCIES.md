@@ -321,7 +321,6 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [@smithy/util-utf8](https://www.npmjs.com/package/@smithy/util-utf8/v/2.3.0) | 2.3.0 | Apache-2.0 | Runtime / optional |
 | [@smithy/util-utf8](https://www.npmjs.com/package/@smithy/util-utf8/v/4.5.2) | 4.5.2 | Apache-2.0 | Runtime / optional |
 | [@smithy/util-waiter](https://www.npmjs.com/package/@smithy/util-waiter/v/4.6.2) | 4.6.2 | Apache-2.0 | Runtime / optional |
-| [@stablelib/base64](https://www.npmjs.com/package/@stablelib/base64/v/1.0.1) | 1.0.1 | MIT | Runtime / optional |
 | [@standard-schema/spec](https://www.npmjs.com/package/@standard-schema/spec/v/1.1.0) | 1.1.0 | MIT | Runtime / optional |
 | [@supabase/auth-js](https://www.npmjs.com/package/@supabase/auth-js/v/2.103.0) | 2.103.0 | MIT | Runtime / optional |
 | [@supabase/functions-js](https://www.npmjs.com/package/@supabase/functions-js/v/2.103.0) | 2.103.0 | MIT | Runtime / optional |
@@ -442,7 +441,6 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [cjs-module-lexer](https://www.npmjs.com/package/cjs-module-lexer/v/2.3.0) | 2.3.0 | MIT | Runtime / optional |
 | [client-only](https://www.npmjs.com/package/client-only/v/0.0.1) | 0.0.1 | MIT | Runtime / optional |
 | [cliui](https://www.npmjs.com/package/cliui/v/8.0.1) | 8.0.1 | ISC | Runtime / optional |
-| [clsx](https://www.npmjs.com/package/clsx/v/2.1.1) | 2.1.1 | MIT | Runtime / optional |
 | [color-convert](https://www.npmjs.com/package/color-convert/v/2.0.1) | 2.0.1 | MIT | Runtime / optional |
 | [color-name](https://www.npmjs.com/package/color-name/v/1.1.4) | 1.1.4 | MIT | Runtime / optional |
 | [concat-map](https://www.npmjs.com/package/concat-map/v/0.0.1) | 0.0.1 | MIT | Development |
@@ -508,7 +506,6 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [fast-glob](https://www.npmjs.com/package/fast-glob/v/3.3.1) | 3.3.1 | MIT | Development |
 | [fast-json-stable-stringify](https://www.npmjs.com/package/fast-json-stable-stringify/v/2.1.0) | 2.1.0 | MIT | Development |
 | [fast-levenshtein](https://www.npmjs.com/package/fast-levenshtein/v/2.0.6) | 2.0.6 | MIT | Development |
-| [fast-sha256](https://www.npmjs.com/package/fast-sha256/v/1.3.0) | 1.3.0 | Unlicense | Runtime / optional |
 | [fastq](https://www.npmjs.com/package/fastq/v/1.20.3) | 1.20.3 | ISC | Development |
 | [fdir](https://www.npmjs.com/package/fdir/v/6.5.0) | 6.5.0 | MIT | Development |
 | [fetch-blob](https://www.npmjs.com/package/fetch-blob/v/3.2.0) | 3.2.0 | MIT | Runtime / optional |
@@ -731,7 +728,6 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [source-map-js](https://www.npmjs.com/package/source-map-js/v/1.2.2) | 1.2.2 | BSD-3-Clause | Runtime / optional |
 | [source-map-support](https://www.npmjs.com/package/source-map-support/v/0.5.21) | 0.5.21 | MIT | Development |
 | [stable-hash](https://www.npmjs.com/package/stable-hash/v/0.0.5) | 0.0.5 | MIT | Development |
-| [standardwebhooks](https://www.npmjs.com/package/standardwebhooks/v/1.0.0) | 1.0.0 | MIT | Runtime / optional |
 | [stop-iteration-iterator](https://www.npmjs.com/package/stop-iteration-iterator/v/1.1.0) | 1.1.0 | MIT | Development |
 | [string-width](https://www.npmjs.com/package/string-width/v/4.2.3) | 4.2.3 | MIT | Runtime / optional |
 | [string-width](https://www.npmjs.com/package/string-width/v/5.1.2) | 5.1.2 | MIT | Runtime / optional |
@@ -750,9 +746,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [styled-jsx](https://www.npmjs.com/package/styled-jsx/v/5.1.6) | 5.1.6 | MIT | Runtime / optional |
 | [supports-color](https://www.npmjs.com/package/supports-color/v/7.2.0) | 7.2.0 | MIT | Development |
 | [supports-preserve-symlinks-flag](https://www.npmjs.com/package/supports-preserve-symlinks-flag/v/1.0.0) | 1.0.0 | MIT | Runtime / optional |
-| [svix](https://www.npmjs.com/package/svix/v/1.99.1) | 1.99.1 | MIT | Runtime / optional |
 | [systeminformation](https://www.npmjs.com/package/systeminformation/v/5.33.16) | 5.33.16 | MIT | Runtime / optional |
-| [tailwind-merge](https://www.npmjs.com/package/tailwind-merge/v/3.5.0) | 3.5.0 | MIT | Runtime / optional |
 | [tailwindcss](https://www.npmjs.com/package/tailwindcss/v/4.2.2) | 4.2.2 | MIT | Development |
 | [tapable](https://www.npmjs.com/package/tapable/v/2.3.3) | 2.3.3 | MIT | Development |
 | [temporal-polyfill](https://www.npmjs.com/package/temporal-polyfill/v/0.2.5) | 0.2.5 | MIT | Runtime / optional |
