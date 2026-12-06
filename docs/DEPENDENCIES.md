@@ -166,6 +166,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [@img/sharp-win32-x64](https://www.npmjs.com/package/@img/sharp-win32-x64/v/0.35.5) | 0.35.5 | Apache-2.0 AND LGPL-3.0-or-later | Runtime / optional |
 | [@inngest/ai](https://www.npmjs.com/package/@inngest/ai/v/0.1.8) | 0.1.8 | Apache-2.0 | Runtime / optional |
 | [@isaacs/cliui](https://www.npmjs.com/package/@isaacs/cliui/v/8.0.2) | 8.0.2 | ISC | Runtime / optional |
+| [@isaacs/nonrecursive-glob-match](https://www.npmjs.com/package/@isaacs/nonrecursive-glob-match/v/1.1.0) | 1.1.0 | BlueOak-1.0.0 | Development |
 | [@jpwilliams/waitgroup](https://www.npmjs.com/package/@jpwilliams/waitgroup/v/2.1.1) | 2.1.1 | MIT | Runtime / optional |
 | [@jridgewell/gen-mapping](https://www.npmjs.com/package/@jridgewell/gen-mapping/v/0.3.13) | 0.3.13 | MIT | Development |
 | [@jridgewell/remapping](https://www.npmjs.com/package/@jridgewell/remapping/v/2.3.5) | 2.3.5 | MIT | Development |
@@ -174,16 +175,16 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [@jridgewell/trace-mapping](https://www.npmjs.com/package/@jridgewell/trace-mapping/v/0.3.31) | 0.3.31 | MIT | Development |
 | [@js-sdsl/ordered-map](https://www.npmjs.com/package/@js-sdsl/ordered-map/v/4.4.2) | 4.4.2 | MIT | Runtime / optional |
 | [@napi-rs/wasm-runtime](https://www.npmjs.com/package/@napi-rs/wasm-runtime/v/1.2.5) | 1.2.5 | MIT | Development |
-| [@next/env](https://www.npmjs.com/package/@next/env/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
+| [@next/env](https://www.npmjs.com/package/@next/env/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
 | [@next/eslint-plugin-next](https://www.npmjs.com/package/@next/eslint-plugin-next/v/16.4.3) | 16.4.3 | MIT | Development |
-| [@next/swc-darwin-arm64](https://www.npmjs.com/package/@next/swc-darwin-arm64/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-darwin-x64](https://www.npmjs.com/package/@next/swc-darwin-x64/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-linux-arm64-gnu](https://www.npmjs.com/package/@next/swc-linux-arm64-gnu/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-linux-arm64-musl](https://www.npmjs.com/package/@next/swc-linux-arm64-musl/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-linux-x64-gnu](https://www.npmjs.com/package/@next/swc-linux-x64-gnu/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-linux-x64-musl](https://www.npmjs.com/package/@next/swc-linux-x64-musl/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-win32-arm64-msvc](https://www.npmjs.com/package/@next/swc-win32-arm64-msvc/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
-| [@next/swc-win32-x64-msvc](https://www.npmjs.com/package/@next/swc-win32-x64-msvc/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
+| [@next/swc-darwin-arm64](https://www.npmjs.com/package/@next/swc-darwin-arm64/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-darwin-x64](https://www.npmjs.com/package/@next/swc-darwin-x64/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-linux-arm64-gnu](https://www.npmjs.com/package/@next/swc-linux-arm64-gnu/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-linux-arm64-musl](https://www.npmjs.com/package/@next/swc-linux-arm64-musl/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-linux-x64-gnu](https://www.npmjs.com/package/@next/swc-linux-x64-gnu/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-linux-x64-musl](https://www.npmjs.com/package/@next/swc-linux-x64-musl/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-win32-arm64-msvc](https://www.npmjs.com/package/@next/swc-win32-arm64-msvc/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
+| [@next/swc-win32-x64-msvc](https://www.npmjs.com/package/@next/swc-win32-x64-msvc/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
 | [@nodelib/fs.scandir](https://www.npmjs.com/package/@nodelib/fs.scandir/v/2.1.5) | 2.1.5 | MIT | Development |
 | [@nodelib/fs.stat](https://www.npmjs.com/package/@nodelib/fs.stat/v/2.0.5) | 2.0.5 | MIT | Development |
 | [@nodelib/fs.walk](https://www.npmjs.com/package/@nodelib/fs.walk/v/1.2.8) | 1.2.8 | MIT | Development |
@@ -362,16 +363,16 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [@types/react](https://www.npmjs.com/package/@types/react/v/19.2.14) | 19.2.14 | MIT | Development |
 | [@types/react-dom](https://www.npmjs.com/package/@types/react-dom/v/19.2.3) | 19.2.3 | MIT | Development |
 | [@types/ws](https://www.npmjs.com/package/@types/ws/v/8.18.2) | 8.18.2 | MIT | Runtime / optional |
-| [@typescript-eslint/eslint-plugin](https://www.npmjs.com/package/@typescript-eslint/eslint-plugin/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/parser](https://www.npmjs.com/package/@typescript-eslint/parser/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/project-service](https://www.npmjs.com/package/@typescript-eslint/project-service/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/scope-manager](https://www.npmjs.com/package/@typescript-eslint/scope-manager/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/tsconfig-utils](https://www.npmjs.com/package/@typescript-eslint/tsconfig-utils/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/type-utils](https://www.npmjs.com/package/@typescript-eslint/type-utils/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/types](https://www.npmjs.com/package/@typescript-eslint/types/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/typescript-estree](https://www.npmjs.com/package/@typescript-eslint/typescript-estree/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/utils](https://www.npmjs.com/package/@typescript-eslint/utils/v/8.72.0) | 8.72.0 | MIT | Development |
-| [@typescript-eslint/visitor-keys](https://www.npmjs.com/package/@typescript-eslint/visitor-keys/v/8.72.0) | 8.72.0 | MIT | Development |
+| [@typescript-eslint/eslint-plugin](https://www.npmjs.com/package/@typescript-eslint/eslint-plugin/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/parser](https://www.npmjs.com/package/@typescript-eslint/parser/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/project-service](https://www.npmjs.com/package/@typescript-eslint/project-service/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/scope-manager](https://www.npmjs.com/package/@typescript-eslint/scope-manager/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/tsconfig-utils](https://www.npmjs.com/package/@typescript-eslint/tsconfig-utils/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/type-utils](https://www.npmjs.com/package/@typescript-eslint/type-utils/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/types](https://www.npmjs.com/package/@typescript-eslint/types/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/typescript-estree](https://www.npmjs.com/package/@typescript-eslint/typescript-estree/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/utils](https://www.npmjs.com/package/@typescript-eslint/utils/v/8.74.0) | 8.74.0 | MIT | Development |
+| [@typescript-eslint/visitor-keys](https://www.npmjs.com/package/@typescript-eslint/visitor-keys/v/8.74.0) | 8.74.0 | MIT | Development |
 | [@unrs/resolver-binding-android-arm-eabi](https://www.npmjs.com/package/@unrs/resolver-binding-android-arm-eabi/v/1.12.2) | 1.12.2 | MIT | Development |
 | [@unrs/resolver-binding-android-arm64](https://www.npmjs.com/package/@unrs/resolver-binding-android-arm64/v/1.12.2) | 1.12.2 | MIT | Development |
 | [@unrs/resolver-binding-darwin-arm64](https://www.npmjs.com/package/@unrs/resolver-binding-darwin-arm64/v/1.12.2) | 1.12.2 | MIT | Development |
@@ -425,7 +426,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [bowser](https://www.npmjs.com/package/bowser/v/2.14.1) | 2.14.1 | MIT | Runtime / optional |
 | [brace-expansion](https://www.npmjs.com/package/brace-expansion/v/1.1.21) | 1.1.21 | MIT | Development |
 | [brace-expansion](https://www.npmjs.com/package/brace-expansion/v/2.1.7) | 2.1.7 | MIT | Runtime / optional |
-| [brace-expansion](https://www.npmjs.com/package/brace-expansion/v/5.0.12) | 5.0.12 | MIT | Development |
+| [brace-expansion](https://www.npmjs.com/package/brace-expansion/v/5.1.2) | 5.1.2 | MIT | Development |
 | [braces](https://www.npmjs.com/package/braces/v/3.0.3) | 3.0.3 | MIT | Development |
 | [browserslist](https://www.npmjs.com/package/browserslist/v/4.29.4) | 4.29.4 | MIT | Development |
 | [buffer-from](https://www.npmjs.com/package/buffer-from/v/1.1.2) | 1.1.2 | MIT | Development |
@@ -446,7 +447,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [convert-source-map](https://www.npmjs.com/package/convert-source-map/v/2.0.0) | 2.0.0 | MIT | Development |
 | [cookie](https://www.npmjs.com/package/cookie/v/1.1.1) | 1.1.1 | MIT | Runtime / optional |
 | [cross-fetch](https://www.npmjs.com/package/cross-fetch/v/4.1.0) | 4.1.0 | MIT | Runtime / optional |
-| [cross-spawn](https://www.npmjs.com/package/cross-spawn/v/7.0.6) | 7.0.6 | MIT | Runtime / optional |
+| [cross-spawn](https://www.npmjs.com/package/cross-spawn/v/7.1.2) | 7.1.2 | MIT | Runtime / optional |
 | [csstype](https://www.npmjs.com/package/csstype/v/3.2.3) | 3.2.3 | MIT | Development |
 | [damerau-levenshtein](https://www.npmjs.com/package/damerau-levenshtein/v/1.0.8) | 1.0.8 | BSD-2-Clause | Development |
 | [data-uri-to-buffer](https://www.npmjs.com/package/data-uri-to-buffer/v/4.0.1) | 4.0.1 | MIT | Runtime / optional |
@@ -553,7 +554,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [https-proxy-agent](https://www.npmjs.com/package/https-proxy-agent/v/7.0.6) | 7.0.6 | MIT | Runtime / optional |
 | [iceberg-js](https://www.npmjs.com/package/iceberg-js/v/0.8.1) | 0.8.1 | MIT | Runtime / optional |
 | [ignore](https://www.npmjs.com/package/ignore/v/5.3.2) | 5.3.2 | MIT | Development |
-| [ignore](https://www.npmjs.com/package/ignore/v/7.0.13) | 7.0.13 | MIT | Development |
+| [ignore](https://www.npmjs.com/package/ignore/v/7.0.17) | 7.0.17 | MIT | Development |
 | [import-fresh](https://www.npmjs.com/package/import-fresh/v/3.3.1) | 3.3.1 | MIT | Development |
 | [import-in-the-middle](https://www.npmjs.com/package/import-in-the-middle/v/1.15.0) | 1.15.0 | Apache-2.0 | Runtime / optional |
 | [import-in-the-middle](https://www.npmjs.com/package/import-in-the-middle/v/3.5.2) | 3.5.2 | Apache-2.0 | Runtime / optional |
@@ -634,7 +635,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [merge2](https://www.npmjs.com/package/merge2/v/1.4.1) | 1.4.1 | MIT | Development |
 | [micromatch](https://www.npmjs.com/package/micromatch/v/4.0.8) | 4.0.8 | MIT | Development |
 | [minimalistic-assert](https://www.npmjs.com/package/minimalistic-assert/v/1.0.1) | 1.0.1 | ISC | Runtime / optional |
-| [minimatch](https://www.npmjs.com/package/minimatch/v/10.2.6) | 10.2.6 | BlueOak-1.0.0 | Development |
+| [minimatch](https://www.npmjs.com/package/minimatch/v/11.0.10) | 11.0.10 | BlueOak-1.0.0 | Development |
 | [minimatch](https://www.npmjs.com/package/minimatch/v/3.1.5) | 3.1.5 | ISC | Development |
 | [minimatch](https://www.npmjs.com/package/minimatch/v/9.0.9) | 9.0.9 | ISC | Runtime / optional |
 | [minimist](https://www.npmjs.com/package/minimist/v/1.2.8) | 1.2.8 | MIT | Development |
@@ -644,7 +645,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [nanoid](https://www.npmjs.com/package/nanoid/v/3.3.20) | 3.3.20 | MIT | Runtime / optional |
 | [napi-postinstall](https://www.npmjs.com/package/napi-postinstall/v/0.3.7) | 0.3.7 | MIT | Development |
 | [natural-compare](https://www.npmjs.com/package/natural-compare/v/1.4.0) | 1.4.0 | MIT | Development |
-| [next](https://www.npmjs.com/package/next/v/16.4.3) | 16.4.3 | MIT | Runtime / optional |
+| [next](https://www.npmjs.com/package/next/v/16.4.5) | 16.4.5 | MIT | Runtime / optional |
 | [node-domexception](https://www.npmjs.com/package/node-domexception/v/1.0.0) | 1.0.0 | MIT | Runtime / optional |
 | [node-exports-info](https://www.npmjs.com/package/node-exports-info/v/1.6.2) | 1.6.2 | MIT | Development |
 | [node-fetch](https://www.npmjs.com/package/node-fetch/v/2.7.0) | 2.7.0 | MIT | Runtime / optional |
@@ -711,6 +712,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [scheduler](https://www.npmjs.com/package/scheduler/v/0.27.0) | 0.27.0 | MIT | Runtime / optional |
 | [semver](https://www.npmjs.com/package/semver/v/6.3.1) | 6.3.1 | ISC | Development |
 | [semver](https://www.npmjs.com/package/semver/v/7.8.5) | 7.8.5 | ISC | Development |
+| [semver](https://www.npmjs.com/package/semver/v/7.8.6) | 7.8.6 | ISC | Development |
 | [set-function-length](https://www.npmjs.com/package/set-function-length/v/1.2.2) | 1.2.2 | MIT | Development |
 | [set-function-name](https://www.npmjs.com/package/set-function-name/v/2.0.2) | 2.0.2 | MIT | Development |
 | [set-proto](https://www.npmjs.com/package/set-proto/v/1.0.0) | 1.0.0 | MIT | Development |
@@ -762,7 +764,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [typed-array-byte-offset](https://www.npmjs.com/package/typed-array-byte-offset/v/1.0.5) | 1.0.5 | MIT | Development |
 | [typed-array-length](https://www.npmjs.com/package/typed-array-length/v/1.0.8) | 1.0.8 | MIT | Development |
 | [typescript](https://www.npmjs.com/package/typescript/v/6.0.2) | 6.0.2 | Apache-2.0 | Runtime / optional |
-| [typescript-eslint](https://www.npmjs.com/package/typescript-eslint/v/8.72.0) | 8.72.0 | MIT | Development |
+| [typescript-eslint](https://www.npmjs.com/package/typescript-eslint/v/8.74.0) | 8.74.0 | MIT | Development |
 | [ulid](https://www.npmjs.com/package/ulid/v/2.4.0) | 2.4.0 | MIT | Runtime / optional |
 | [unbox-primitive](https://www.npmjs.com/package/unbox-primitive/v/1.1.0) | 1.1.0 | MIT | Development |
 | [undici-types](https://www.npmjs.com/package/undici-types/v/7.18.2) | 7.18.2 | MIT | Runtime / optional |
@@ -781,7 +783,7 @@ Generated from `package-lock.json` by `npm run notices:generate`. These declarat
 | [wrap-ansi](https://www.npmjs.com/package/wrap-ansi/v/7.0.0) | 7.0.0 | MIT | Runtime / optional |
 | [wrap-ansi](https://www.npmjs.com/package/wrap-ansi/v/8.1.0) | 8.1.0 | MIT | Runtime / optional |
 | [wrap-ansi-cjs](https://www.npmjs.com/package/wrap-ansi-cjs/v/7.0.0) | 7.0.0 | MIT | Runtime / optional |
-| [ws](https://www.npmjs.com/package/ws/v/8.22.0) | 8.22.0 | MIT | Runtime / optional |
+| [ws](https://www.npmjs.com/package/ws/v/8.23.1) | 8.23.1 | MIT | Runtime / optional |
 | [xlsx](https://www.npmjs.com/package/xlsx/v/0.20.3) | 0.20.3 | Apache-2.0 | Runtime / optional |
 | [xtend](https://www.npmjs.com/package/xtend/v/4.0.2) | 4.0.2 | MIT | Runtime / optional |
 | [y18n](https://www.npmjs.com/package/y18n/v/5.0.8) | 5.0.8 | ISC | Runtime / optional |
